@@ -1,6 +1,6 @@
 {
   "station": "FMしおまち 76.4",
-  "updated_at": "2026-12-21T10:05:39+09:00",
+  "updated_at": "2026-12-22T12:14:47+09:00",
   "broadcasts": [
     {
       "date": "2026-08-01",
@@ -2963,6 +2963,27 @@
         "processing": "fm-narrowband-v2",
         "pronunciation_overrides": [
           "潮待"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "time": "07:46",
+      "program": "朝のしおまち情報",
+      "type": "催事情報",
+      "title": "昨日開催予定の催しについて",
+      "text": "午前7時46分、催し物のお知らせです。\n\n潮待市役所夜間窓口で明日予定されていた催しは、昨日、予定どおり終了しました。忘れ物の受け取りは開催前日まで受け付けています。\n\n以上、催し物のお知らせでした。",
+      "audio": "audio/2026-12-22.mp3",
+      "voice": {
+        "engine": "VOICEVOX Nemo",
+        "number": 6,
+        "style_id": 10006,
+        "label": "女声6 / ノーマル",
+        "speed_scale": 0.95,
+        "intonation_scale": 0.42,
+        "processing": "fm-narrowband-v2",
+        "pronunciation_overrides": [
+          "潮待市役所"
         ]
       }
     }
